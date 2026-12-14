@@ -89,6 +89,7 @@ module "watsonx_ai" {
   resource_tags     = var.resource_tags
   project_name      = "${local.prefix}project-cnai"
 
+  ibmcloud_api_key                = var.ibmcloud_api_key
   watsonx_ai_studio_instance_name = "${local.prefix}wx-studio"
   watsonx_ai_studio_plan          = local.watson_plan["studio"]
 
